@@ -22,7 +22,7 @@
       }
    ],
    "dependencies": {
-      "underscore": "1.4.3"
+      "underscore": "1.13.8"
    },
    "devDependencies": {
       "grunt": "0.4.x",
